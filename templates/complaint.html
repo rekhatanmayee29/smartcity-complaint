@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart City Complaint</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Raise a Complaint</h2>
+
+<form method="POST">
+    <label>State:</label>
+    <select name="state" required>
+        <option>Andhra Pradesh</option>
+        <option>Telangana</option>
+    </select>
+
+    <label>District:</label>
+    <input type="text" name="district" required>
+
+    <label>City / Town / Village:</label>
+    <input type="text" name="city" required>
+
+    <label>Area Name:</label>
+    <input type="text" name="area" required>
+
+    <label>Street Name:</label>
+    <input type="text" name="street" required>
+
+    <label>Issue:</label>
+    <select name="issue">
+        <option>Pothole</option>
+        <option>Broken Street Light</option>
+        <option>Garbage Overflow</option>
+        <option>Water Leakage</option>
+        <option>Other</option>
+    </select>
+
+    <label>If Other, describe issue:</label>
+    <textarea name="description"></textarea>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <button type="submit">Submit Complaint</button>
+</form>
+
+</body>
+</html>
